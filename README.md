@@ -1,1 +1,1 @@
-# Game-of-Stones-ALGO
+# Game-of-Stones-ALGO.This program determines who wins a stone-removal game where players can remove 2, 3, or 5 stones per turn — if n % 7 is 0 or 1, the second player wins; otherwise, the first player wins.
